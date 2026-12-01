@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-11-28T04:54:30",
-  "duracao_segundos": 42.2,
+  "atualizado_em": "2026-12-01T12:03:23",
+  "duracao_segundos": 37.7,
   "papeis_br": 998,
   "papeis_us": 71,
   "taxa_minima_atratividade": 0.1375,
-  "setores_br_em_cache": 169,
+  "setores_br_em_cache": 170,
   "etapas": {
     "fundamentus": {
       "ok": true,
@@ -27,5 +27,7 @@
       "erro": null
     }
   },
-  "avisos": []
+  "avisos": [
+    "WARNING investimentos.fontes.bcb: Falha ao obter IPCA no BCB: Expecting value: line 1 column 1 (char 0)"
+  ]
 }
