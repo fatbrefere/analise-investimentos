@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-04T11:39:23",
-  "duracao_segundos": 45.3,
+  "atualizado_em": "2026-12-05T04:40:36",
+  "duracao_segundos": 41.8,
   "papeis_br": 998,
   "papeis_us": 71,
   "taxa_minima_atratividade": 0.1375,
@@ -27,8 +27,5 @@
       "erro": null
     }
   },
-  "avisos": [
-    "WARNING investimentos.fontes.bcb: Falha ao obter IPCA no BCB: Expecting value: line 1 column 1 (char 0)",
-    "WARNING investimentos.fontes.bcb: Falha ao obter IGP-M no BCB: Expecting value: line 1 column 1 (char 0)"
-  ]
+  "avisos": []
 }
