@@ -1,5 +1,5 @@
 {
-  "data_referencia": "2026-12-17",
+  "data_referencia": "2026-12-18",
   "ipca_12m": 0.048163533804706615,
   "ipca_ultimo_mes": 0.0036,
   "ipca_mes_referencia": "11/2026",
@@ -7,13 +7,15 @@
   "igpm_12m": 0.06264628621638879,
   "ipca_esperado_12m": 0.055137,
   "juro_real_selic": 0.08523141982531368,
-  "juro_real_cdi": 0.08792390833815733,
+  "juro_real_cdi": 0.08787668583705477,
   "meta_inflacao": 0.03,
   "selic_meta": 0.1375,
-  "cdi_12m": 0.14032216827435073,
-  "dolar": 5.7691,
+  "cdi_12m": 0.14027267137071986,
+  "dolar": 5.7256,
   "fonte_dolar": "BCB PTAX",
   "fonte_cdi": "BCB 12 (acumulado dos últimos 12 meses)",
-  "erros": {},
-  "atualizado_em": "2026-12-17T03:27:50"
+  "erros": {
+    "ipca": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "atualizado_em": "2026-12-18T02:39:20"
 }
