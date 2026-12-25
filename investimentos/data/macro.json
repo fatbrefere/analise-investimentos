@@ -1,5 +1,5 @@
 {
-  "data_referencia": "2026-12-24",
+  "data_referencia": "2026-12-25",
   "ipca_12m": 0.048163533804706615,
   "ipca_ultimo_mes": 0.0036,
   "ipca_mes_referencia": "11/2026",
@@ -11,7 +11,7 @@
   "meta_inflacao": 0.03,
   "selic_meta": 0.1375,
   "cdi_12m": 0.14012419355025352,
-  "dolar": 5.646299839019775,
+  "dolar": 5.642000198364258,
   "fonte_dolar": "Yahoo BRL=X",
   "fonte_cdi": "BCB 12 (acumulado dos últimos 12 meses)",
   "erros": {
@@ -23,5 +23,5 @@
     "cdi_anual": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
     "dolar": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
-  "atualizado_em": "2026-12-24T03:38:43"
+  "atualizado_em": "2026-12-25T03:19:38"
 }
