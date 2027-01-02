@@ -1,5 +1,5 @@
 {
-  "data_referencia": "2027-01-01",
+  "data_referencia": "2027-01-02",
   "ipca_12m": 0.048163533804706615,
   "ipca_ultimo_mes": 0.0036,
   "ipca_mes_referencia": "11/2026",
@@ -15,5 +15,5 @@
   "fonte_dolar": "BCB PTAX",
   "fonte_cdi": "BCB 12 (acumulado dos últimos 12 meses)",
   "erros": {},
-  "atualizado_em": "2027-01-01T03:58:07"
+  "atualizado_em": "2027-01-02T03:39:04"
 }
